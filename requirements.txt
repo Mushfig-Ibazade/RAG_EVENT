@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+chromadb
+sentence-transformers
+openpyxl
+pydantic
+torch

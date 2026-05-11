@@ -1,0 +1,13 @@
+# env faylları
+.env
+.env.local
+
+# node modules
+node_modules/
+
+# build
+dist/
+build/
+
+# logs
+*.log
