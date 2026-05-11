@@ -1,13 +1,11 @@
-# env faylları
-.env
-.env.local
+__pycache__/
+*.pyc
 
-# node modules
-node_modules/
+.ipynb_checkpoints/
+*.ipynb
 
-# build
-dist/
-build/
+text.txt
 
-# logs
-*.log
+iticket_events.csv
+ticket_az_df.xlsx
+iticket_clean_with_description.xlsx
